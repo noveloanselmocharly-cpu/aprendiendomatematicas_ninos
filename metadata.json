@@ -1,0 +1,8 @@
+{
+  "name": "MATHSTARS",
+  "description": "Una divertida aplicación de aprendizaje de matemáticas para niños con avatares personalizables, juegos y un sistema de recompensas.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": []
+}
